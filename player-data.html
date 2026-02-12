@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Player Data Sheet - Sory DIALLO</title>
+
+<style>
+/* General */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 20px;
+    color: #222;
+}
+
+.container {
+    max-width: 650px;
+    margin: auto;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: flex-start;
+    border-bottom: 2px solid #e5e5e5;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    gap: 30px;
+}
+
+.header-left img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid #0073e6;
+}
+
+.header-right {
+    flex: 1;
+}
+
+.player-name {
+    font-weight: normal;
+    font-size: 28px;
+    margin: 0 0 10px 0;
+}
+
+.player-name strong {
+    font-weight: bold;
+}
+
+.header-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 40px;
+}
+
+.header-info div {
+    width: calc(50% - 20px);
+}
+
+.header-info strong {
+    font-weight: bold;
+}
+
+.header-right small {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Info Section */
+.info-section {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+/* Left column */
+.info-left {
+    flex: 1;
+    font-size: 14px;
+    border-right: 2px solid #ccc;
+    padding-right: 20px;
+}
+
+.info-left div {
+    margin-bottom: 8px;
+}
+
+.info-left strong {
+    font-weight: bold;
+}
+
+/* Right column */
+.info-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.field-container {
+    position: relative;
+}
+
+.football-field {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Position dots */
+.position-dot {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: white;
+    border: 2px solid #0073e6;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.position-dot.main-position {
+    width: 25px;
+    height: 25px;
+    border-width: 3px;
+}
+
+/* Sections */
+h2.section {
+    font-size: 20px;
+    border-bottom: 2px solid #0073e6;
+    padding-bottom: 5px;
+    margin-top: 30px;
+    color: #0073e6;
+}
+
+/* Profile & Contact */
+.profile, .contact {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.contact strong {
+    font-weight: bold;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background: #f0f0f0;
+}
+
+/* Video */
+.video-link {
+    color: #fff;
+    background: #0073e6;
+    padding: 6px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* Footer */
+.footer {
+    margin-top: 30px;
+    font-size: 12px;
+    color: #555;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.pf-topbar{
+  background:#0d2bbf;
+  color:white;
+  height:75px;
+  display:flex;
+  align-items:center; /* THIS centers everything vertically */
+  position:relative;
+  margin:-20px -20px 20px -20px;
+  padding:0 20px;
+}
+
+/* Logo left */
+.pf-left{
+  display:flex;
+  align-items:center;   /* forces perfect vertical alignment */
+  height:100%;
+}
+
+.pf-left img{
+  width:70px;
+  height:auto;
+  display:block;
+}
+
+/* Centered title */
+.pf-title{
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:34px;
+  font-style:italic;
+  font-weight:700;
+  letter-spacing:1px;
+}
+strong {
+    font-size: 14px;
+}
+
+.player-name strong {
+    font-size: inherit;
+}
+
+</style>
+</head>
+
+<body>
+<header class="pf-topbar">
+
+  <div class="pf-left">
+    <img src="pf-logo.png" alt="PF Logo">
+  </div>
+
+  <div class="pf-title">
+    Player Focus
+  </div>
+
+</header>
+
+
+
+<div class="container">
+
+<!-- Header -->
+<div class="header">
+    <div class="header-left">
+        <img src="IMG_0164.jpg" alt="Ibrahima Sory Diallo">
+    </div>
+
+    <div class="header-right">
+        <h1 class="player-name"><strong >#19</strong> Ibrahima Sory <strong>Diallo</strong></h1>
+
+        <div class="header-info">
+            <div>Date of Birth: <strong>04/11/2005 (20)</strong></div>
+            <div>Citizenship: <strong>🇨🇦 Canada</strong></div>
+            <div>Position: <strong>Attacking Midfield</strong></div>
+            <div>Current Club: <strong>Free Agent</strong></div>
+        </div>
+
+        <small>Player Data Sheet </small>
+    </div>
+</div>
+
+<!-- Info Section -->
+<div class="info-section">
+
+    <div class="info-left">
+        <div>Place of Birth: <strong>Quebec 🇨🇦</strong></div>
+        <div>Height: <strong>185 cm</strong></div>
+
+        <div style="display: grid; grid-template-columns: max-content auto; gap: 5px;"> 
+          <div>Citizenship:</div> <div><strong>🇨🇦 Canada<br>🇬🇳 Guinea</strong></div> </div>
+
+        <div>Position: <strong>Attacking Midfielder</strong></div>
+
+        <div style="display: grid; grid-template-columns: max-content auto; gap: 5px;"> 
+          <div>Other positions:</div> <div><strong>Right Midfield<br>Centre-Forward</strong></div> </div>
+
+        <div>Preferred Foot: <strong>Right</strong></div>
+    </div>
+
+    <div class="info-right">
+        <div class="field-container">
+            <img src="fb.png" alt="Football Field" class="football-field">
+
+            <div class="position-dot" style="top: 8%; left: 51.5%;"></div>
+            <div class="position-dot" style="top: 34%; left: 91%;"></div>
+            <div class="position-dot main-position" style="top: 23%; left: 51.5%;"></div>
+        </div>
+    </div>
+
+</div>
+
+<!-- Profile -->
+<h2 class="section">Profile</h2>
+<div class="profile">
+Player is a highly technical and versatile footballer, capable of playing effectively across multiple positions. 
+Excels in delivering decisive final passes and creating scoring opportunities for teammates. 
+Demonstrates excellent stamina with the ability to repeatedly make high-intensity efforts throughout the match. 
+Shows great composure and intelligence in tight spaces, able to navigate crowded areas and maintain possession under pressure. 
+Overall, a dynamic player with vision, creativity, and the work rate to influence the game both offensively and defensively.
+</div>
+
+
+<!-- Career -->
+<h2 class="section">Career Overview</h2>
+<table>
+<thead>
+<tr>
+    <th>Season</th>
+    <th>Club</th>
+    <th>League</th>
+    <th><img src="app.png" alt="Apps" width="25"></th>
+    <th><img src="goal.png" alt="Goals" width="32"></th>
+    <th><img src="passe.png" alt="Assists" width="28"></th>
+    <th><img src="minutes.png" alt="Minutes" width="35"></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td>2024/25</td>
+    <td><img src="logo.png" alt="Paris 13" width="20" style="vertical-align: middle; margin-right: 5px;">🇫🇷 Paris 13 Atletico U21</td>
+    <td>Regional 1</td>
+    <td>15</td>
+    <td>2</td>
+    <td>9</td>
+    <td>1,120</td>
+</tr>
+</tbody>
+</table>
+
+<!-- Video -->
+<h2 class="section">Video / Highlights</h2>
+<p>
+<a href="https://youtu.be/puzHZKLjkbc" target="_blank" class="video-link">
+Watch Highlights
+</a>
+</p>
+
+<!-- Youth -->
+<h2 class="section">Youth Clubs</h2>
+<table>
+<thead>
+<tr>
+    <th>Years</th>
+    <th>Club</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+    <td>2020–2023</td>
+    <td><img src="logob1.png" alt="Be" width="20" style="vertical-align: middle; margin-right: 5px;">🇸🇳 Be Sport Academy</td>
+</tr>
+<tr>
+    <td>2017–2020</td>
+    <td><img src="logob.png" alt="Barca Academy Logo" width="20" style="vertical-align: middle; margin-right: 5px;">🇨🇦 Barca Academy</td>
+</tr>
+</tbody>
+</table>
+
+<!-- Footer -->
+<div class="footer">
+This player data sheet is independently created. All information is based on publicly available sources and may not be up to date. For inquiries, please contact the creator.
+</div>
+
+</div>
+</body>
+</html>
